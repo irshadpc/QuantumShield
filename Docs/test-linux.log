@@ -1,0 +1,57 @@
+Building for debugging...
+[0/13] Write sources
+[2/13] Write swift-version--1BA0962812E73E12.txt
+[4/17] Compiling QuantumShield Crypto.swift
+[5/17] Compiling QuantumShield KeychainStore.swift
+[6/17] Compiling QuantumShield Wire.swift
+[7/17] Emitting module QuantumShield
+[8/18] Wrapping AST for QuantumShield for debugging
+[10/21] Compiling QuantumShieldTests CryptoTests.swift
+[11/21] Compiling QuantumShieldTests WireTests.swift
+[12/21] Emitting module QuantumShieldTests
+[13/22] /mnt/data/QuantumShield/.build/x86_64-unknown-linux-gnu/debug/QuantumShieldPackageDiscoveredTests.derived/all-discovered-tests.swift
+[14/22] Write sources
+[15/22] Wrapping AST for QuantumShieldTests for debugging
+[17/25] Emitting module QuantumShieldPackageDiscoveredTests
+[18/25] Compiling QuantumShieldPackageDiscoveredTests QuantumShieldTests.swift
+[19/25] Compiling QuantumShieldPackageDiscoveredTests all-discovered-tests.swift
+[20/26] /mnt/data/QuantumShield/.build/x86_64-unknown-linux-gnu/debug/QuantumShieldPackageTests.derived/runner.swift
+[21/26] Write sources
+[22/26] Wrapping AST for QuantumShieldPackageDiscoveredTests for debugging
+[24/28] Emitting module QuantumShieldPackageTests
+[25/28] Compiling QuantumShieldPackageTests runner.swift
+[26/29] Wrapping AST for QuantumShieldPackageTests for debugging
+[27/29] Write Objects.LinkFileList
+[28/29] Linking QuantumShieldPackageTests.xctest
+Build complete! (9.76s)
+Test Suite 'All tests' started at 2026-12-04 17:59:17.368
+Test Suite 'debug.xctest' started at 2026-12-04 17:59:17.385
+Test Suite 'WireTests' started at 2026-12-04 17:59:17.386
+Test Case 'WireTests.testAllTruncationsAndTrailingByte' started at 2026-12-04 17:59:17.386
+Test Case 'WireTests.testAllTruncationsAndTrailingByte' passed (0.003 seconds)
+Test Case 'WireTests.testContextBoundsAndDomainSeparation' started at 2026-12-04 17:59:17.388
+Test Case 'WireTests.testContextBoundsAndDomainSeparation' passed (0.101 seconds)
+Test Case 'WireTests.testDeterministicMalformedInputCorpus' started at 2026-12-04 17:59:17.489
+Test Case 'WireTests.testDeterministicMalformedInputCorpus' passed (0.005 seconds)
+Test Case 'WireTests.testEmptyAndMaximumPlaintextShape' started at 2026-12-04 17:59:17.495
+Test Case 'WireTests.testEmptyAndMaximumPlaintextShape' passed (0.003 seconds)
+Test Case 'WireTests.testForgedLengths' started at 2026-12-04 17:59:17.497
+Test Case 'WireTests.testForgedLengths' passed (0.0 seconds)
+Test Case 'WireTests.testMagicVersionSuite' started at 2026-12-04 17:59:17.498
+Test Case 'WireTests.testMagicVersionSuite' passed (0.0 seconds)
+Test Case 'WireTests.testNonZeroDataIndex' started at 2026-12-04 17:59:17.498
+Test Case 'WireTests.testNonZeroDataIndex' passed (0.0 seconds)
+Test Case 'WireTests.testOversizedAndInvalidEncodes' started at 2026-12-04 17:59:17.498
+Test Case 'WireTests.testOversizedAndInvalidEncodes' passed (0.0 seconds)
+Test Case 'WireTests.testRoundTripAndLayout' started at 2026-12-04 17:59:17.498
+Test Case 'WireTests.testRoundTripAndLayout' passed (0.0 seconds)
+Test Suite 'WireTests' passed at 2026-12-04 17:59:17.498
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.113 (0.113) seconds
+Test Suite 'debug.xctest' passed at 2026-12-04 17:59:17.499
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.113 (0.113) seconds
+Test Suite 'All tests' passed at 2026-12-04 17:59:17.499
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.113 (0.113) seconds
+◇ Test run started.
+↳ Testing Library Version: 6.2.1 (c9d57c83568b06d)
+↳ Target Platform: x86_64-unknown-linux-gnu
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
